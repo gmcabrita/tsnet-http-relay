@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/sardanioss/httpcloak v1.7.4
-	tailscale.com v1.106.5
+	tailscale.com v1.106.6
 )
 
 require (
